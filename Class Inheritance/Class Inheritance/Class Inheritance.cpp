@@ -49,7 +49,7 @@ public:
     Circle(double radiusParam) : radius(radiusParam) {} 
     double getArea() 
     {
-        return 2 * PI * radius;
+        return PI * radius * radius;
     }
 };
 
